@@ -25,6 +25,11 @@ export class DestinosService {
     );
   }
 
+  agregarDestinoPrueba() {
+
+  alert('Botón presionado');
+
+}
   agregarDestino(nombre: string) {
 
     this.http.post<any>(

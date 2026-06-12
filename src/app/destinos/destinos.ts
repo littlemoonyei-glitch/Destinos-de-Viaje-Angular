@@ -1,10 +1,14 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { DestinosService } from './destinos.service';
 
+import { TrackClickDirective }
+from '../directives/track-click.directive';
+
 @Component({
   selector: 'app-destinos',
   standalone: true,
-  templateUrl: './destinos.html'
+  templateUrl: './destinos.html',
+  imports: [TrackClickDirective]
 })
 export class DestinosComponent implements OnInit {
 
@@ -24,14 +28,16 @@ export class DestinosComponent implements OnInit {
 
   }
 
-  agregarDestinoPrueba() {
+agregarDestinoPrueba() {
 
-    const nombre =
-      'Destino ' + Date.now();
+  console.log('Botón presionado');
 
-    this.destinosService
-      .agregarDestino(nombre);
+  const nombre =
+    'Destino ' + Date.now();
 
-  }
+  this.destinosService
+    .agregarDestino(nombre);
+
+}
 
 }

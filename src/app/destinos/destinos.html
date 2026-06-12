@@ -1,7 +1,7 @@
 <h1>Destinos</h1>
 
 <button (click)="agregarDestinoPrueba()">
-  Agregar destino
+  Probar Click
 </button>
 
 <ul>
@@ -9,3 +9,9 @@
     <li>{{ destino.nombre }}</li>
   }
 </ul>
+
+<button
+  appTrackClick
+  trackingTag="agregar-destino">
+  Agregar destino
+</button>
