@@ -1,0 +1,11 @@
+<h1>Destinos</h1>
+
+<button (click)="agregarDestinoPrueba()">
+  Agregar destino
+</button>
+
+<ul>
+  @for (destino of destinos; track destino.id) {
+    <li>{{ destino.nombre }}</li>
+  }
+</ul>
